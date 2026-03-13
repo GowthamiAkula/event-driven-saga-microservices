@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+
+# IDE
+.vscode/
+.idea/
+
+# LocalStack data
+.localstack/
